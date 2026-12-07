@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Admission Party for Raymond Jonathan Cetwayo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#000;--panel:#0d0c0a;--gold:#c9a227;--gold-hi:#ecd48a;--ivory:#f5f1e8;--muted:#b8b09c;--line:rgba(201,162,39,.4);
+  --display:'Cinzel','Trajan Pro',Georgia,serif;--text:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --g:linear-gradient(var(--gold),var(--gold));
+  --corners:var(--g) 0 0/26px 2px no-repeat,var(--g) 0 0/2px 26px no-repeat,var(--g) 100% 0/26px 2px no-repeat,var(--g) 100% 0/2px 26px no-repeat,var(--g) 0 100%/26px 2px no-repeat,var(--g) 0 100%/2px 26px no-repeat,var(--g) 100% 100%/26px 2px no-repeat,var(--g) 100% 100%/2px 26px no-repeat;
+  color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth;height:100%}
+body{margin:0;background:var(--bg);color:var(--ivory);font:500 1.2rem/1.65 var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+body::after{content:"";position:fixed;inset:0;z-index:25;pointer-events:none;opacity:.09;mix-blend-mode:overlay;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.spot{position:fixed;inset:0;z-index:24;pointer-events:none;background:radial-gradient(460px circle at var(--mx,50%) var(--my,25%),rgba(201,162,39,.1),transparent 62%)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.gold{background:linear-gradient(100deg,#9c7a14 0%,#f3dd9a 25%,#c9a227 45%,#fff2c2 55%,#b8921f 75%,#ecd48a 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 10s ease-in-out infinite alternate}
+@keyframes foil{from{background-position:0 0}to{background-position:100% 0}}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:calc(14px + env(safe-area-inset-top,0px)) clamp(18px,4vw,48px) 14px;border-bottom:1px solid transparent;transition:background .4s,border-color .4s}
+nav.solid{background:rgba(0,0,0,.9);border-color:var(--line);backdrop-filter:blur(8px)}
+.mono{font:500 1.15rem var(--display);letter-spacing:.2em;text-decoration:none;color:var(--gold-hi)}
+nav ul{display:flex;gap:clamp(16px,3vw,40px);list-style:none;margin:0;padding:0}
+nav ul a{font:400 .8rem var(--display);letter-spacing:.18em;text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+nav ul a:hover{border-color:var(--gold)}
+
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden;padding:96px 26px 52px;
+  background:radial-gradient(ellipse 70% 55% at 50% 30%,rgba(201,162,39,.2),transparent 70%),radial-gradient(ellipse at 50% 120%,rgba(201,162,39,.12),transparent 60%)}
+.hero::before{content:"";position:absolute;inset:84px 20px 20px;border:1px solid rgba(201,162,39,.28);pointer-events:none;z-index:1}
+.hero::after{content:"";position:absolute;inset:78px 14px 14px;pointer-events:none;z-index:1;background:var(--corners)}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-copy{position:relative;z-index:2;max-width:880px}
+.crest{width:clamp(210px,29vh,280px);aspect-ratio:1;margin:0 auto 1rem;perspective:900px}
+.tilt{width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.gyro{position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:float 9s ease-in-out infinite}
+.gyro::before{content:"";position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.3),transparent 70%)}
+.r{position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--gold-hi);transform-style:preserve-3d;box-shadow:0 0 30px rgba(201,162,39,.45),inset 0 0 30px rgba(201,162,39,.25)}
+.r .r{inset:9%}
+.r1{animation:ra 16s linear infinite}.r2{animation:rb 12s linear infinite}.r3{animation:rc 9s linear infinite}
+.r1::after{content:"";position:absolute;top:-5px;left:50%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--gold-hi);box-shadow:0 0 16px 4px rgba(236,212,138,.8)}
+.r3::after{content:"";position:absolute;bottom:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px 3px rgba(201,162,39,.8)}
+@keyframes ra{to{transform:rotateY(360deg)}}
+@keyframes rb{to{transform:rotateX(360deg)}}
+@keyframes rc{to{transform:rotate3d(1,1,0,360deg)}}
+@keyframes float{0%,100%{transform:translateY(-8px)}50%{transform:translateY(8px)}}
+.gyro svg{position:absolute;inset:17%;width:66%;height:66%;filter:drop-shadow(0 0 10px rgba(201,162,39,.5))}
+.gyro path,.gyro circle{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.6s .3s cubic-bezier(.4,0,.2,1) forwards}
+.swing path{animation-delay:1.2s!important}
+.swing{transform-origin:100px 62px;animation:rock 8s ease-in-out 3.8s infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes rock{0%,100%{transform:rotate(-2.4deg)}50%{transform:rotate(2.4deg)}}
+.invited{margin:0 0 .5rem;font-style:italic;color:var(--muted);font-size:1.3rem;animation:fade 1.6s 1s both}
+.hero h1{margin:0;font:400 clamp(2.3rem,min(8.5vw,10.5vh),5.6rem)/1.05 var(--display);animation:settle 1.8s .6s cubic-bezier(.2,.7,.2,1) both,foil 10s ease-in-out infinite alternate}
+@keyframes settle{from{opacity:0;letter-spacing:.26em}to{opacity:1;letter-spacing:.06em}}
+.hero .name{margin:1.6rem 0 .2rem;font:400 clamp(1.05rem,3vw,1.7rem) var(--display);letter-spacing:.3em;animation:fade 1.4s 1.5s both}
+.hero .sub{margin:0;font-style:italic;color:var(--muted);animation:fade 1.4s 1.7s both}
+.facts{margin:1.5rem auto 1.8rem;padding:.9rem 0;border-block:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem 2.6rem;font-size:clamp(1.15rem,2.6vw,1.45rem);animation:fade 1.4s 1.9s both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.btn{display:inline-block;font:500 .85rem var(--display);letter-spacing:.22em;text-decoration:none;color:var(--gold-hi);background:transparent;border:1px solid var(--gold);padding:1.05rem 2.8rem;cursor:pointer;transition:background .5s,color .5s,box-shadow .5s;animation:fade 1.4s 2.1s both}
+.btn:hover{background:var(--gold);color:#000;box-shadow:0 0 36px rgba(201,162,39,.35)}
+
+section.pad{padding:clamp(70px,11vw,130px) 22px;max-width:1040px;margin:0 auto}
+.line{border-top:1px solid var(--line)}
+h2{margin:0 0 .5rem;font:400 clamp(1.9rem,4.6vw,3rem)/1.15 var(--display);letter-spacing:.08em;text-align:center}
+.rule{width:140px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:1.6rem auto 2rem;position:relative}
+.rule::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;background:var(--bg);border:1px solid var(--gold);transform:translate(-50%,-50%) rotate(45deg)}
+.lede{text-align:center;color:var(--muted);font-style:italic;margin:0 auto 2rem;max-width:36rem}
+.date{text-align:center;margin-bottom:2.4rem}
+.big{display:block;font:400 clamp(8rem,26vw,17rem)/.82 var(--display);color:rgba(201,162,39,.07);-webkit-text-stroke:1px rgba(236,212,138,.85)}
+.mo{margin:-.2em 0 0;font:400 clamp(1rem,2.6vw,1.4rem) var(--display);letter-spacing:.3em;position:relative}
+
+.scene{perspective:1200px}
+.invite{position:relative;margin:0;padding:clamp(14px,2vw,26px) clamp(22px,4vw,56px);border:1px solid transparent;
+  background:linear-gradient(var(--panel),var(--panel)) padding-box,linear-gradient(135deg,#7a5f10,#f3dd9a 30%,#8a6b12 55%,#e8cf80 80%,#7a5f10) border-box;
+  transform-style:preserve-3d;transition:transform .25s ease-out,box-shadow .4s}
+.invite::after{content:"";position:absolute;inset:8px;pointer-events:none;background:var(--corners);opacity:.8}
+.invite.live{box-shadow:0 30px 70px rgba(0,0,0,.8),0 0 60px rgba(201,162,39,.12)}
+.row{display:grid;grid-template-columns:minmax(110px,180px) 1fr;gap:1rem 2rem;padding:1.5rem 0;border-bottom:1px solid rgba(201,162,39,.22);align-items:baseline}
+.row:last-child{border-bottom:0}
+.row dt{font:400 .85rem var(--display);letter-spacing:.14em;color:var(--gold)}
+.row dd{margin:0;font-size:1.4rem}
+.row small{display:block;color:var(--muted);font-size:1.05rem;font-style:italic}
+.count{display:flex;justify-content:center;margin:3.4rem 0 2.4rem}
+.count div{padding:0 clamp(14px,4vw,42px);border-left:1px solid var(--line);text-align:center}
+.count div:first-child{border:0}
+.count b{display:block;font:400 clamp(2.1rem,6vw,3.5rem)/1 var(--display);min-width:2ch;color:var(--gold-hi)}
+.count span{font-size:1rem;color:var(--muted);font-style:italic}
+.center{text-align:center}
+
+.wrap{max-width:620px;margin:0 auto}
+label,legend{display:block;font:400 .8rem var(--display);letter-spacing:.14em;color:var(--gold);margin:1.5rem 0 .5rem;padding:0}
+input[type=text],input[type=tel],select,textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ivory);font:500 1.25rem var(--text);padding:.5rem 0;border-radius:0}
+select option{background:#111;color:var(--ivory)}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--gold-hi)}
+fieldset{border:0;padding:0;margin:0}
+.choice{display:flex;gap:12px;flex-wrap:wrap}
+.choice label{margin:0}
+.choice input{position:absolute;opacity:0}
+.choice span{display:block;border:1px solid var(--line);padding:.7rem 1.3rem;cursor:pointer;transition:background .3s,color .3s}
+.choice input:checked+span{background:var(--gold);color:#000;border-color:var(--gold)}
+.choice input:focus-visible+span{outline:2px solid var(--gold-hi);outline-offset:3px}
+.err{color:#e8a08a;min-height:1.5em;margin:1rem 0 0;font-size:1.05rem}
+.send{text-align:center;margin-top:1.2rem}
+.send .btn,.done .btn{animation:none}
+.done{text-align:center;border:1px solid var(--line);padding:2.6rem 1.5rem;animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(22px) rotateX(35deg)}to{opacity:1;transform:none}}
+.done h3{font:400 1.7rem var(--display);letter-spacing:.08em;margin:0 0 .6rem}
+.done .btn{margin-top:1.4rem}
+[hidden]{display:none!important}
+
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px)}
+.contact h3{font:400 1.1rem var(--display);letter-spacing:.12em;color:var(--gold);margin:0 0 1rem}
+.phone{font:400 clamp(1.5rem,4vw,2rem) var(--display);letter-spacing:.06em;text-decoration:none;border-bottom:1px solid var(--gold)}
+details{border-bottom:1px solid rgba(201,162,39,.22);padding:.8rem 0}
+summary{cursor:pointer;font-size:1.25rem}
+details p{margin:.5rem 0 .3rem;color:var(--muted)}
+footer{text-align:center;padding:56px 22px 72px;border-top:1px solid var(--line);color:var(--muted);font-size:1.05rem}
+footer .mono{display:block;margin-bottom:.6rem;font-size:1.6rem}
+
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity 1s,transform 1s}
+.js .rv.in{opacity:1;transform:none}
+html[data-motion=off] *,html[data-motion=off] *::before,html[data-motion=off] *::after{animation:none!important;transition:none!important}
+html[data-motion=off] .rv{opacity:1!important;transform:none!important}
+html[data-motion=off] .gyro path,html[data-motion=off] .gyro circle{stroke-dashoffset:0}
+.mot{position:fixed;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;background:rgba(0,0,0,.75);border:1px solid var(--line);color:var(--gold-hi);font:400 .72rem var(--display);letter-spacing:.14em;padding:.55rem .9rem;cursor:pointer;backdrop-filter:blur(6px)}
+.mot:hover{background:var(--gold);color:#000}
+@media (max-width:720px){
+  nav ul li:not(:last-child){display:none}
+  .row{grid-template-columns:1fr;gap:.2rem;padding:1.2rem 0}
+  .contact{grid-template-columns:1fr}
+  .count div{padding:0 12px}
+}
+@media (prefers-reduced-motion:reduce){
+  html:not([data-motion=on]) *,html:not([data-motion=on]) *::before,html:not([data-motion=on]) *::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  html:not([data-motion=on]) .rv{opacity:1;transform:none}
+  html:not([data-motion=on]) .gyro path,html:not([data-motion=on]) .gyro circle{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+<div class="spot" id="spot" aria-hidden="true"></div>
+<nav id="nav" aria-label="Main">
+  <a class="mono" href="#home" aria-label="Home">RJC</a>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#details">Event details</a></li>
+    <li><a href="#rsvp">RSVP</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="home">
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <div class="crest" aria-hidden="true"><div class="tilt" id="tilt"><div class="gyro">
+      <div class="r r1"><div class="r r2"><div class="r r3"></div></div></div>
+      <svg viewBox="0 0 200 200" fill="none" stroke="#ecd48a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="100" cy="30" r="5" pathLength="1"/>
+        <path pathLength="1" d="M100 35V160"/>
+        <path pathLength="1" d="M66 166H134M78 160H122"/>
+        <g class="swing">
+          <path pathLength="1" d="M34 62Q100 44 166 62"/>
+          <path pathLength="1" d="M34 62L14 114M34 62L54 114"/>
+          <path pathLength="1" d="M10 114H58Q54 138 34 138Q14 138 10 114Z"/>
+          <path pathLength="1" d="M166 62L146 114M166 62L186 114"/>
+          <path pathLength="1" d="M142 114H190Q186 138 166 138Q146 138 142 114Z"/>
+        </g>
+      </svg>
+    </div></div></div>
+    <p class="invited">You are cordially invited to the</p>
+    <h1 class="gold">Admission Party</h1>
+    <p class="name">Raymond Jonathan Cetwayo</p>
+    <p class="sub">Celebrating his admission to the Bar</p>
+    <div class="facts">
+      <span>Friday, 11th December</span>
+      <span>3:00 PM</span>
+      <span class="venue-text">Venue to be announced</span>
+    </div>
+    <a class="btn" href="#rsvp">RSVP</a>
+  </div>
+</header>
+
+<main>
+<section class="pad" id="details">
+  <h2 class="rv gold">Event details</h2>
+  <div class="rule"></div>
+  <div class="date rv"><span class="big" aria-hidden="true">11</span><p class="mo">Friday, December 2026</p></div>
+  <div class="scene rv">
+    <dl class="invite" id="invite">
+      <div class="row"><dt>Date</dt><dd>Friday, 11th December 2026</dd></div>
+      <div class="row"><dt>Time</dt><dd>3:00 PM<small>East Africa Time</small></dd></div>
+      <div class="row"><dt>Venue</dt><dd class="venue-text">To be announced<small>The location will be sent to guests who RSVP.</small></dd></div>
+      <div class="row"><dt>Dress</dt><dd>Formal attire<small>Black and gold are welcome.</small></dd></div>
+    </dl>
+  </div>
+  <div class="count rv" role="timer" aria-label="Time until the party">
+    <div><b id="d">00</b><span>days</span></div>
+    <div><b id="h">00</b><span>hours</span></div>
+    <div><b id="m">00</b><span>minutes</span></div>
+    <div><b id="s">00</b><span>seconds</span></div>
+  </div>
+  <p class="center rv"><a class="btn" id="cal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Admission+Party+for+Raymond+Jonathan+Cetwayo&dates=20261211T120000Z/20261211T150000Z">Add to calendar</a></p>
+</section>
+
+<section class="pad line" id="rsvp">
+  <h2 class="rv gold">RSVP</h2>
+  <div class="rule"></div>
+  <p class="lede rv">Let us know if you can join. Your reply goes to the host on WhatsApp.</p>
+  <div class="wrap rv">
+    <form id="form" novalidate>
+      <label for="name">Full name</label>
+      <input type="text" id="name" autocomplete="name">
+      <label for="phone">Phone number</label>
+      <input type="tel" id="phone" autocomplete="tel" placeholder="+254">
+      <label for="guests">Number of guests, including you</label>
+      <select id="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      <fieldset>
+        <legend>Will you attend?</legend>
+        <div class="choice">
+          <label><input type="radio" name="a" value="yes" checked><span>Joyfully accept</span></label>
+          <label><input type="radio" name="a" value="no"><span>Regretfully decline</span></label>
+        </div>
+      </fieldset>
+      <label for="note">Dietary needs or a message</label>
+      <textarea id="note" rows="2"></textarea>
+      <p class="err" id="err" role="alert"></p>
+      <div class="send"><button class="btn" type="submit">Send RSVP</button></div>
+    </form>
+    <div class="done" id="done" hidden>
+      <h3 class="gold">Thank you</h3>
+      <p id="doneMsg"></p>
+      <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Confirm on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="pad line" id="contact">
+  <h2 class="rv gold">Contact</h2>
+  <div class="rule"></div>
+  <div class="contact rv">
+    <div>
+      <h3>Reach the host</h3>
+      <p><a class="phone" href="tel:+254714780308">+254 714 780 308</a></p>
+      <p style="color:var(--muted)">Call, or <a href="https://wa.me/254714780308" target="_blank" rel="noopener">message on WhatsApp</a>, with any question about the day.</p>
+    </div>
+    <div>
+      <h3>Good to know</h3>
+      <details><summary>What time should I arrive?</summary><p>The celebration begins at 3:00 PM. Please arrive a little before.</p></details>
+      <details><summary>Where is the venue?</summary><p>It is still being confirmed. Guests who RSVP will receive the location.</p></details>
+      <details><summary>Can I bring a guest?</summary><p>Yes. Add the total number of guests in your RSVP.</p></details>
+      <details><summary>What should I wear?</summary><p>Formal attire. Black and gold are welcome.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<button class="mot" id="mot" type="button" aria-pressed="true">Animation: on</button>
+<footer>
+  <span class="mono">RJC</span>
+  Admission Party for Raymond Jonathan Cetwayo<br>Friday, 11th December 2026 at 3:00 PM
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+// Set the venue here once it is confirmed, e.g. const VENUE = "The Venue Name, Nairobi";
+const VENUE = "";
+if (VENUE) {
+  document.querySelectorAll('.venue-text').forEach(function (el) { el.textContent = VENUE; });
+  var cal = document.getElementById('cal'); cal.href += '&location=' + encodeURIComponent(VENUE);
+}
+const sysCalm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+let calm = sysCalm;
+const mot = document.getElementById('mot');
+function setMotion(on) {
+  calm = !on;
+  document.documentElement.setAttribute('data-motion', on ? 'on' : 'off');
+  mot.textContent = 'Animation: ' + (on ? 'on' : 'off');
+  mot.setAttribute('aria-pressed', String(on));
+}
+setMotion(!sysCalm);
+mot.addEventListener('click', function () { setMotion(calm); });
+const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+const nav = document.getElementById('nav');
+function onScroll() { nav.classList.toggle('solid', window.scrollY > 40); }
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+// countdown to 3:00 PM East Africa Time
+const target = new Date('2026-12-11T15:00:00+03:00').getTime();
+const pad = function (n) { return String(n).padStart(2, '0'); };
+function tick() {
+  let t = Math.max(0, target - Date.now());
+  const d = Math.floor(t / 864e5); t %= 864e5;
+  const h = Math.floor(t / 36e5); t %= 36e5;
+  document.getElementById('d').textContent = pad(d);
+  document.getElementById('h').textContent = pad(h);
+  document.getElementById('m').textContent = pad(Math.floor(t / 6e4));
+  document.getElementById('s').textContent = pad(Math.floor((t % 6e4) / 1e3));
+}
+tick(); setInterval(tick, 1000);
+
+const io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+  es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: .12 }) : null;
+document.querySelectorAll('.rv').forEach(function (el) { io ? io.observe(el) : el.classList.add('in'); });
+
+// gold dust drifting up through the hero
+(function () {
+  const c = document.getElementById('dust'); if (!c.getContext) return;
+  const x = c.getContext('2d'); let w, h, run = true; const P = [];
+  function size() { w = c.width = c.offsetWidth; h = c.height = c.offsetHeight; }
+  size(); addEventListener('resize', size);
+  for (let i = 0; i < 60; i++) P.push({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.6 + .4, v: Math.random() * .25 + .08, p: Math.random() * 6.28 });
+  function f(t) {
+    if (!run || calm) { x.clearRect(0, 0, w, h); } else {
+      x.clearRect(0, 0, w, h);
+      P.forEach(function (p) {
+        p.y -= p.v; p.x += Math.sin(t / 2500 + p.p) * .15;
+        if (p.y < -5) { p.y = h + 5; p.x = Math.random() * w; }
+        x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.283);
+        x.fillStyle = 'rgba(236,212,138,' + (.25 + .45 * Math.abs(Math.sin(t / 1400 + p.p))) + ')';
+        x.shadowColor = '#c9a227'; x.shadowBlur = 8; x.fill();
+      });
+    }
+    requestAnimationFrame(f);
+  }
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { run = e[0].isIntersecting; }).observe(c);
+  requestAnimationFrame(f);
+})();
+
+// crest follows the cursor on desktop and leans with the scroll on touch screens
+(function () {
+  const hero = document.getElementById('home'), t = document.getElementById('tilt');
+  
+  if (fine) {
+    hero.addEventListener('pointermove', function (e) {
+      const r = hero.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5;
+      if (!calm) t.style.transform = 'rotateX(' + (-py * 24) + 'deg) rotateY(' + (px * 32) + 'deg)';
+    });
+    hero.addEventListener('pointerleave', function () { t.style.transform = ''; });
+    const sp = document.getElementById('spot');
+    addEventListener('pointermove', function (e) { sp.style.setProperty('--mx', e.clientX + 'px'); sp.style.setProperty('--my', e.clientY + 'px'); }, { passive: true });
+  } else {
+    addEventListener('scroll', function () { if (!calm) t.style.transform = 'rotateX(' + Math.min(scrollY / 10, 45) + 'deg)'; }, { passive: true });
+  }
+})();
+
+// invitation panel tilts toward the cursor
+const inv = document.getElementById('invite');
+if (fine) {
+  inv.addEventListener('pointermove', function (e) {
+    const r = inv.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5;
+    inv.classList.add('live');
+    if (!calm) inv.style.transform = 'rotateX(' + (-py * 5) + 'deg) rotateY(' + (px * 7) + 'deg)';
+  });
+  inv.addEventListener('pointerleave', function () { inv.classList.remove('live'); inv.style.transform = ''; });
+}
+
+// RSVP
+const form = document.getElementById('form');
+form.addEventListener('submit', function (ev) {
+  ev.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const err = document.getElementById('err');
+  if (!name) { err.textContent = 'Enter your full name so the host knows who is replying.'; return; }
+  if (phone.replace(/\D/g, '').length < 9) { err.textContent = 'Enter a phone number the host can reach you on.'; return; }
+  err.textContent = '';
+  const yes = form.elements.a.value === 'yes';
+  const guests = document.getElementById('guests').value;
+  const note = document.getElementById('note').value.trim();
+  const msg = 'RSVP for Raymond Jonathan Cetwayo’s Admission Party, Friday 11th December, 3:00 PM.\n' +
+    'Name: ' + name + '\nPhone: ' + phone + '\n' +
+    (yes ? 'Attending with ' + guests + ' guest(s) in total.' : 'Regretfully unable to attend.') +
+    (note ? '\nNote: ' + note : '');
+  document.getElementById('wa').href = 'https://wa.me/254714780308?text=' + encodeURIComponent(msg);
+  document.getElementById('doneMsg').textContent = yes
+    ? 'We look forward to celebrating with you, ' + name + '. Send your reply on WhatsApp to confirm it with the host. The venue details will follow.'
+    : 'We are sorry you cannot make it, ' + name + '. Send your reply on WhatsApp so the host has it.';
+  form.hidden = true;
+  document.getElementById('done').hidden = false;
+});
+</script>
+</body>
+</html>
